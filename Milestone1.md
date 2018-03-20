@@ -1,5 +1,3 @@
-Research Question
-What is the larger context of your project?
 # Research Question
 
 * What is the larger context of your project?
