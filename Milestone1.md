@@ -50,7 +50,7 @@ In the article that is going to serve as a guide for our project -Küssner 2017-
 --Advice in which sample of music to choose as representative of slow or fast pace
 --
 
-Maryam Zakani (maryam.zacani@epfl.ch)
+Maryam Zakani (maryam.zakani@epfl.ch)
 Evgeniy Chervonenko (evgeniy.chervonenko@epfl.ch)
 Jenny Yela (jenny.yelabello@epfl.ch)
 
