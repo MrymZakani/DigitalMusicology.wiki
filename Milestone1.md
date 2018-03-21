@@ -14,14 +14,13 @@ One use case is for drivers : Is there any music which drivers should not be all
 
 # Concepts and Data
 
-* What is the concrete focus of your project?
-* Which musically relevant concepts do you use or study?
-While we think that music has an effect on decision making, at this stage, we do not know what musical concepts actually have this effect. During our research and given the literature, we will define a certain musical concept and use it in our research. 
-* How can they be operationalized?
+Concretely, we are going to investigate the effect of music on humans' decisions.
+While we think that there is an strong effect, at this stage, we do not know what musical concepts actually have this effect. During our research and given the literature, we will define a certain musical concept and use it in our research.
 * Which datasets can help you answer your research question? 
+
 * Do they already exist or do you need to create them?
 
-We planned to use online questionnaire to test our hypothesis. 
+We planned to use online questionnaire to test our hypothesis. People will w
 
 # Methods
 There are various methods to approach this:
