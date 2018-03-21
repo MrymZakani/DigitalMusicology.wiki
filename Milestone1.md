@@ -22,3 +22,4 @@
 * Which issues are not yet addressed that your project supplements?
 * For which part of your project do you need input and/or support from our side?
 * Inform us about your team members (name and email).
+[Myers Briggs Personality Test](http://www.myersbriggs.org/)
