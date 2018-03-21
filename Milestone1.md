@@ -30,7 +30,7 @@ There are various methods to approach this:
 They are related to the research question because we could analyze if music has an effect to the decision making of the user. If there is a significant difference in time between the control group and the test group, then we could answer our research question based on this outcome. We might need to make certain assumptions about the control and test group as well as about the method of the test and the music genre. For instance, to choose a specific song/musical piece we would assume that it would be a generally assumed that a piece is perceived the same way based on our Western definition of that concept of music. We would also assume that the musical piece would not create additional emotions apart from making the decision in a certain time frame - like personal affiliation to the musical concept.
 
 # Literature
-* What is the state-of-the-art in relation to your question? Name at least 3 relevant publications.
+
 The closest paper to our research question is: "Eysenck's Theory of Personality and the Role of Background Music in Cognitive Task Performance: A Mini-Review of Conflicting Findings and a New Perspective" published in November of 2017 in Frontiers in Psychology journal by Mats B. Küssner. In it, the author makes a review of previous studies of the influence that music has on cognitive task performance according to personality treats. 
 
 The second interesting paper is "Effects of music tempo and task difficulty on multi-attribute decision-making: An eye-tracking approach" published in January of 2009 in Computers in human behaviour journal by Rong-Fuh Day, Chien-Huang Lin, Wen-Hung Huang and Sheng-Hsiung Chuang. 
@@ -42,13 +42,14 @@ The fourth paper is "Neuroendocrine responses of healthy volunteers to `techno-m
 Other paper similar to the former is "Music While You Work:
 The Differential Distraction of Background Music on the Cognitive Test Performance of Introverts and Extraverts" published in January of 1997 in the Applied Cognitive Psychology journal by Adrian Furnham and Anna Bradley. 
 
-* Which issues are not yet addressed that your project supplements?
 In the article that is going to serve as a guide for our project -Küssner 2017-, is highlighted the contradictory evidence found on the topic. Our project would have an experimental approach, so we could bring more evidence in such a way that learning from past experiences be included. Also as we are probably going to develop a platform, our analysis could include more participants that the ones that are usually included in this type of studies (near 20). 
 
 * For which part of your project do you need input and/or support from our side?
 --Advice in which would be a most interesting/useful focus: influence of music pace in decision making according to personality **or** influence of music pace in cognitive test performance according to personality
 --Advice in which sample of music to choose as representative of slow or fast pace
 --
+
+In different phases of our project we need your help. First to find a defined area for our research. Second, considering limited music knowledge of our team we will appreciate if you could support us to find effective concepts of music which can affect humans' decision making process.
 
 Maryam Zakani (maryam.zakani@epfl.ch)
 Evgeniy Chervonenko (evgeniy.chervonenko@epfl.ch)
