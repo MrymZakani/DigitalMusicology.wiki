@@ -22,6 +22,7 @@ We plan to use an online questionnaire to test our hypothesis.
 There are various methods to approach this:
 
 1. Assign each person a certain personality trait, it could be by way of Myers-Briggs personality test. Then use each of the personalities and put them into a control group and into a test group. We would then give all of them questions that require them to make a decision, or alternatively it could be a game. In the test group, the user would be listening to a certain genre of music, or ... We would then compare the test group to the control group to see if there is a difference in decision making between the two. 
+[Myers Briggs Personality Test](http://www.myersbriggs.org/)
  
 2. Another approach would be to use the same user and test the user twice. One time, we would give them situations in which he or she would need to make a decision. In the first instance, no music would be played. In the second instance, a specific kind of music would be played. In this approach, we would need to make sure that the user is not exposed to the same decision making questions as that would be biased. We would, therefore, create questions where we would make the assumptions that they are “similar” – meaning that the decision time of the two questions would be the same given all else equal. 
 
@@ -44,14 +45,8 @@ The Differential Distraction of Background Music on the Cognitive Test Performan
 
 In the article that is going to serve as a guide for our project -Küssner 2017-, is highlighted the contradictory evidence found on the topic. Our project would have an experimental approach, so we could bring more evidence in such a way that learning from past experiences be included. Also as we are probably going to make an online questionnaire, our analysis could include more participants that the ones that are usually included in this type of studies (near 20). 
 
-* For which part of your project do you need input and/or support from our side?
---Advice in which would be a most interesting/useful focus: influence of music pace in decision making according to personality **or** influence of music pace in cognitive test performance according to personality
---Advice in which sample of music to choose as representative of slow or fast pace
-
 In different phases of our project we need your help. First to find a defined area for our research. Second, considering limited music knowledge of our team we will appreciate if you could support us to find effective concepts of music which can affect humans' decision making process.
 
 Maryam Zakani (maryam.zakani@epfl.ch)
 Evgeniy Chervonenko (evgeniy.chervonenko@epfl.ch)
 Jenny Yela (jenny.yelabello@epfl.ch)
-
-[Myers Briggs Personality Test](http://www.myersbriggs.org/)
