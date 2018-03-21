@@ -1,7 +1,7 @@
 # Research Question
-Some strong researches has proven that there is strong relationship between personality and music taste.
+Some studies had proven that there is a strong relationship between personality and music influence.
 We are interested to find out how much Listening to music can change our personality. It is broad question and we decided to make it more specific focus on decision making. So our question is "Does listening to music affect our decision making?"
-To investigating this effect we can consider long term influence or just immediate effect.
+To investigating this effect we could consider long term influence or just immediate effect.
 As our study should be done in one semester we focused on immediate effect. This effect can be considered in different aspects:
 
 1. effect on decision. The main idea is this "Does Music has any observable effect on decisions?".
