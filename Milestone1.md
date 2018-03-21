@@ -3,6 +3,7 @@
 * What is the larger context of your project?
 * Why is it interesting (for you)?
 * What are possible outcomes? 
+
 Some strong researches has proven that there is strong relationship between personality and music taste.
 We are interested to find out how much Listening to music can change our personality. It is broad question and we decided to make it more specific focus on decision making. So our question is "Does listening to music affect our decision making?"
 To investigating this effect we can consider long term influence or just immediate effect.
