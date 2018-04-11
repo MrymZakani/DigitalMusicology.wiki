@@ -1,14 +1,14 @@
-* Research Question
+## Research Question
 What is the larger context of your project?
 Why is it interesting (for you)?
 What are possible outcomes? 
-* Concepts and Data
+## Concepts and Data
 What is the concrete focus of your project?
 Which musically relevant concepts do you use or study?
 How can they be operationalized?
 Which datasets can help you answer your research question? 
 Do they already exist or do you need to create them?
-*Methods
+## Methods
 Having into account the methods presented in previous studies on the topic, like (Cummings, Koepsell, Moffat and Rivara, 2001), (Ünal, Steg, and Epstude,2012) and (Brodsky and Slor, 2013), there were selected common socio-demographic variables that seems to alter the way music affects the performance of driving a car. This information is useful, as it can determine the variables that have to be taken into account as control variables, and therefore being introduced as part of the questionnaire in the experiment. 
 
 In Cummings, Koepsell, Moffat, and Rivara (2001), the real scenario is studied (United States):
@@ -22,7 +22,6 @@ The researchers ask for age, gender, driving experience, annual km drove and hea
 They take care that the sound level of the music in the simulated scenario was approximately constant (90dBA).
 
 In Brodsky and Slor (2012), a on-site research is carried on (Israel):
-
 As participants in the studies, there were young-novice drivers with a valid driver’s license.
 The researchers ask for gender, age, ethnic background, socioeconomic level, whether the participant had been prosecuted by a traffic court or a collision.
 As part of the experiment, researchers measured the driver deficiency and vehicle performance.
@@ -30,50 +29,45 @@ Music related questions were how often they listen to music while driving, at wh
 Is important to notice that, in the experiment, the researchers used an alternative music background designed by Bordsky and Kizner (2012), specifically for increased driver safety.
 For taking care of individual differences, each participant completed the Impulsivity and Sensation-Seeking Scale (which classify participants in four categories: thrill and adventure seeking, disinhibition, experience seeking and boredom), and according to the performance of the experiment, the participant was assigned to a driver profile (cautious, moderate, aggressive).
 
-
 Given the purposes and the results of the articles, the questionnaire for the present research is:
-Prerequisite:
-Have you a driver license?
-Do you have any hearing deficiency?
 
-During experiment:
+### Prerequisite:
+* Have you a driver license?
+* Do you have any hearing deficiency?
+
+### During experiment:
 Rating scale Mental effort (if we are using self-reported results)
-Please indicate, your mental effort on a scale ranging from 0 to 150 (0=no effort, 150 = extreme effort).  
+* Please indicate, your mental effort on a scale ranging from 0 to 150 (0=no effort, 150 = extreme effort).  
 Measures on the game (if we are doing it automatically)
+
 -Calculate score(according to frequency and severity of the violation of speeding, acceleration, braking, turning, RPMs) 
 
-Post experiment test:
-PART 1:
-How old are you?
-How many years of experience driving car do you have?
-Hours since last sleep?
-<6
-6-11
-12-17
->=18
-In the last 2 hours before the experiment, have you drunk caffeine beverages 
-Are you experienced in car video games?
-PART 2:
-Did you enjoy listening to the music?
-Did the music was similar to what you usually listen to while driving?
-Did you find the music boring?
-PART 3:
-Sensation seeking scale questionnaire (if focused on young people).
-Personality ..
+### Post experiment test:
+1. PART 1:
+* How old are you?
+* How many years of experience driving car do you have?
+* Hours since last sleep?
+* * Less than 6
+* * 6-11
+* * 12-17
+* More or equal to 18
+* In the last 2 hours before the experiment, have you drunk caffeine beverages 
+* Are you experienced in car video games?
+2. PART 2:
+* Did you enjoy listening to the music?
+* Did the music was similar to what you usually listen to while driving?
+* Did you find the music boring?
+3. PART 3:
+* [Sensation Seeking Scale Questionnaire](http://www.emcdda.europa.eu/html.cfm/index86974EN.html ) (if focused on young people).
+* [Personality test](https://discovermyprofile.com/miniIPIP/introduction.html)
 
-.Sensation Seeking scale questionnaire:
-http://www.emcdda.europa.eu/html.cfm/index86974EN.html 
-We should contact the author if we want the extended version
-..Personality test
-https://discovermyprofile.com/miniIPIP/introduction.html
-
-*Literature
+## Literature
 In the Oxford Handbook of Music Psychology, there is a special section dedicated to the decision of listening to music while driving a car. As state of the art, among​ others, are presented: 
--Brodsky, W. and Slor, Z. (2013). Background music as a risk factor for distraction among
+* Brodsky, W. and Slor, Z. (2013). Background music as a risk factor for distraction among
 young-novice drivers. Accident Analysis & Prevention, 59, 382–393.
--Cummings, R., Kopesell, T.D., Moffat, J.M. and Rivara, F.P. (2001). Drowsiness, counter-measures
+* Cummings, R., Kopesell, T.D., Moffat, J.M. and Rivara, F.P. (2001). Drowsiness, counter-measures
 to drowsiness, and the risk of a motor vehicle crash. Injury Prevention, 7, 194–199.
--Ünal, A.B., Steg, L. and Epstude, K. (2012).  e influence of music on mental e ort and driving performance. Accident Analysis and Prevention, 48, 271–278.
+* Ünal, A.B., Steg, L. and Epstude, K. (2012).  e influence of music on mental e ort and driving performance. Accident Analysis and Prevention, 48, 271–278.
 
 Which issues are not yet addressed that your project supplements?
 For which part of your project do you need input and/or support from our side?
