@@ -73,12 +73,15 @@ Which issues are not yet addressed that your project supplements?
 For which part of your project do you need input and/or support from our side?
 
 ## Data Gathering
-* How did you obtain/create it?
-* In which format is the data?
+The group will gather data by testing reaction time using a self-made game. The game consists of a user driving on the street. The user needs to make a certain reaction (eg. pressing a button) when something or someone gets into the driver’s way. 
+There are going to be three levels of the game. Each level is accompanied by different musical performance that the user hears. The first level, there is no music performed. The second level, the user will hear a musical piece that has lyrics of the user’s mother tongue. And the third level, the user will hear music with lyrics not understood by the user. We will choose songs in Russian language in this case. The levels are randomly assigned so this way, we do not need a control group because each person starts at different levels and hence hear different musical performances. This way, the bias that the user performs “better” on the next level, because he was already predisposed of a certain musical piece can be reduced. 
+
+The raw basics of the game can be found here:
+https://codeincomplete.com/games/racer/v4-final/
+
 ## Preprocessing
-* Transform data so that you can effectively work with it.
-* Is there missing data that you need to account for?
-* Do you need to deal with biases in the data? How?
+What the group is essentially testing for is if users react to obstacles differently depending on whether they hear music they are familiar with, versus the other levels. For instance, if the user hears lyrics that he or she is not familiar with, is the user more distracted because it is trying to analyze the lyrics and hence has a longer reaction time for obstacles? 
+Given that our variable is the lyrics, we have to assume that the music has no affect on the reaction time. We chose Pop music as musical performances, because it is heard most frequently and hence our cognitive system is already pre-disposed to such melodic pieces – meaning that not much distraction is introduced when playing the song. However, when a popular song arises with lyrics and the user starts singing to the song, then there might be some distraction present. We would like to test if such distraction affects reaction time. Same goes with pop music with foreign lyrics.
 ## Basic Statistics
 * How are the features of the data distributed?
 * Can you identify correlations?
