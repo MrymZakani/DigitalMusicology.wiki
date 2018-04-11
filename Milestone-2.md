@@ -79,11 +79,17 @@ There are going to be three levels of the game. Each level is accompanied by dif
 After the game, the user will have to fill out a questionnaire answering questions such as whether the user enjoyed the songs performed. This would allow us to see if emotions were involved when listening to the musical piece, which could also have correlation with the reaction time. 
 
 The following musical pieces are considered:
+
 Foreign language that is not recognized by user: 
+
 https://youtu.be/t1iTDM8IEBk
+
 Mother tongue language:
+
 English: https://youtu.be/e-ORhEE9VVg
+
 Spanish: https://www.youtube.com/watch?v=_I_D_8Z4sJE
+
 Farsi: https://www.radiojavan.com/mp3s/mp3/Mohsen-Chavoshi-Amire-Bi-Gazand
 
 The raw basics of the game can be found here:
