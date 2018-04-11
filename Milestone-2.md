@@ -8,7 +8,14 @@ Which musically relevant concepts do you use or study?
 How can they be operationalized?
 Which datasets can help you answer your research question? 
 Do they already exist or do you need to create them?
-## Methods
+## Literature
+In the Oxford Handbook of Music Psychology, there is a special section dedicated to the decision of listening to music while driving a car. As state of the art, among​ others, are presented: 
+* Brodsky, W. and Slor, Z. (2013). Background music as a risk factor for distraction among
+young-novice drivers. Accident Analysis & Prevention, 59, 382–393.
+* Cummings, R., Kopesell, T.D., Moffat, J.M. and Rivara, F.P. (2001). Drowsiness, counter-measures
+to drowsiness, and the risk of a motor vehicle crash. Injury Prevention, 7, 194–199.
+* Ünal, A.B., Steg, L. and Epstude, K. (2012).  e influence of music on mental e ort and driving performance. Accident Analysis and Prevention, 48, 271–278.
+
 Having into account the methods presented in previous studies on the topic, like (Cummings, Koepsell, Moffat and Rivara, 2001), (Ünal, Steg, and Epstude,2012) and (Brodsky and Slor, 2013), there were selected common socio-demographic variables that seems to alter the way music affects the performance of driving a car. This information is useful, as it can determine the variables that have to be taken into account as control variables, and therefore being introduced as part of the questionnaire in the experiment. 
 
 In Cummings, Koepsell, Moffat, and Rivara (2001), the real scenario is studied (United States):
@@ -29,22 +36,22 @@ Music related questions were how often they listen to music while driving, at wh
 Is important to notice that, in the experiment, the researchers used an alternative music background designed by Bordsky and Kizner (2012), specifically for increased driver safety.
 For taking care of individual differences, each participant completed the Impulsivity and Sensation-Seeking Scale (which classify participants in four categories: thrill and adventure seeking, disinhibition, experience seeking and boredom), and according to the performance of the experiment, the participant was assigned to a driver profile (cautious, moderate, aggressive).
 
-Given the purposes and the results of the articles, the questionnaire for the present research is:
+The present project supplements the issue of familiar music background impact on driving performance, by giving an intercultural approach. It would be interesting to understand if the impact of familiar music on driving, behaves differently from one culture to another. A sample of citizens in Iran, Colombia and United States is expected to be included.
+
+## Methods
+Given the revision of the literature, the questionnaire for each participant in the present research is:
 
 ### Prerequisite:
 * Have you a driver license?
 * Do you have any hearing deficiency?
 
 ### During experiment:
-Rating scale Mental effort (if we are using self-reported results)
-* Please indicate, your mental effort on a scale ranging from 0 to 150 (0=no effort, 150 = extreme effort).  
-Measures on the game (if we are doing it automatically)
-
--Calculate score(according to frequency and severity of the violation of speeding, acceleration, braking, turning, RPMs) 
+Calculate score(according to frequency and severity of the violation of speeding, acceleration, braking, turning, RPMs) 
 
 ### Post experiment test:
 1. PART 1:
 * How old are you?
+* Where are you from?
 * How many years of experience driving car do you have?
 * Hours since last sleep?
 * * Less than 6
@@ -52,7 +59,7 @@ Measures on the game (if we are doing it automatically)
 * * 12-17
 * More or equal to 18
 * In the last 2 hours before the experiment, have you drunk caffeine beverages 
-* Are you experienced in car video games?
+* Are you experienced in-car video games?
 2. PART 2:
 * Did you enjoy listening to the music?
 * Did the music was similar to what you usually listen to while driving?
@@ -60,17 +67,6 @@ Measures on the game (if we are doing it automatically)
 3. PART 3:
 * [Sensation Seeking Scale Questionnaire](http://www.emcdda.europa.eu/html.cfm/index86974EN.html ) (if focused on young people).
 * [Personality test](https://discovermyprofile.com/miniIPIP/introduction.html)
-
-## Literature
-In the Oxford Handbook of Music Psychology, there is a special section dedicated to the decision of listening to music while driving a car. As state of the art, among​ others, are presented: 
-* Brodsky, W. and Slor, Z. (2013). Background music as a risk factor for distraction among
-young-novice drivers. Accident Analysis & Prevention, 59, 382–393.
-* Cummings, R., Kopesell, T.D., Moffat, J.M. and Rivara, F.P. (2001). Drowsiness, counter-measures
-to drowsiness, and the risk of a motor vehicle crash. Injury Prevention, 7, 194–199.
-* Ünal, A.B., Steg, L. and Epstude, K. (2012).  e influence of music on mental e ort and driving performance. Accident Analysis and Prevention, 48, 271–278.
-
-Which issues are not yet addressed that your project supplements?
-For which part of your project do you need input and/or support from our side?
 
 ## Data Gathering
 The group will gather data by testing reaction time using a self-made game. The game consists of a user driving on the street. The user needs to make a certain reaction (eg. pressing a button) when something or someone gets into the driver’s way. 
