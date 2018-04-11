@@ -74,11 +74,15 @@ For which part of your project do you need input and/or support from our side?
 
 ## Data Gathering
 The group will gather data by testing reaction time using a self-made game. The game consists of a user driving on the street. The user needs to make a certain reaction (eg. pressing a button) when something or someone gets into the driver’s way. 
-There are going to be three levels of the game. Each level is accompanied by different musical performance that the user hears. The first level, there is no music performed. The second level, the user will hear a musical piece that has lyrics of the user’s mother tongue. And the third level, the user will hear music with lyrics not understood by the user. We will choose songs in Russian language in this case. The levels are randomly assigned so this way, we do not need a control group because each person starts at different levels and hence hear different musical performances. This way, the bias that the user performs “better” on the next level, because he was already predisposed of a certain musical piece can be reduced. 
+There are going to be three levels of the game. Each level is accompanied by different musical performance that the user hears. The first level, there is music performed without lyrics. The second level, the user will hear a musical piece that has lyrics of the user’s mother tongue. And the third level, the user will hear music with lyrics not understood by the user. We will choose songs in Russian language in this case. The levels are randomly assigned so this way, as to avoid biases. This way, the bias that the user performs “better” on the next level, because he was already predisposed of a certain musical piece can be reduced. 
 
 After the game, the user will have to fill out a questionnaire answering questions such as whether the user enjoyed the songs performed. This would allow us to see if emotions were involved when listening to the musical piece, which could also have correlation with the reaction time. 
 
 The following musical pieces are considered:
+
+Musical piece without any lyrics:
+
+http://in.bgu.ac.il/humsos/art/DocLib/Pages/Scientific-Publications-warren/M1short_R2.mp3
 
 Foreign language that is not recognized by user: 
 
