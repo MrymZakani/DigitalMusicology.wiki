@@ -90,6 +90,5 @@ Given that our variable is the lyrics, we have to assume that the music has no a
 * What can you already infer regarding your research question?
 * What are suitable visualizations for the initial results?
 ## Subsequent steps
-* How will you proceed?
-* Do you need to adjust your research plan?
-* Which methods did you decide to use?
+The next steps are to start testing the game with users and gather the results of their reaction time as well as the questionnaire. We would then start analyzing the effects of different levels on the reaction time. The questionnaire would also give us additional information on whether there were other variables involved that could have affected the user’s reaction time. In this case, we would have to normalize the research so to reduce “outside noise” that could affect reaction time apart from our variable.
+Alternatively, if the questionnaire shows an external variable that the user paid attention to and hence affected the reaction time, our group might reconsider changing our variable. 
