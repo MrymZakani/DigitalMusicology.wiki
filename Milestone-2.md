@@ -1,22 +1,16 @@
 ## Research Question
-What is the larger context of your project?
-Why is it interesting (for you)?
-What are possible outcomes? 
+The larger context of the project is Music Psychology. What the project aims to bring evidence about, is whether the performance in driving is affected by the presence of familiar music.
+A possible outcome would be that as participants hear music with familiar lyrics, they get more distracted, and therefore have a longer reaction time to avoid hazards (as some studies had already shown). Nonetheless, our project would analyze if that implication keeps on being valid while exploring diverse cultures.
+
 ## Concepts and Data
-What is the concrete focus of your project?
-Which musically relevant concepts do you use or study?
-How can they be operationalized?
-Which datasets can help you answer your research question? 
-Do they already exist or do you need to create them?
+
 ## Literature
-In the Oxford Handbook of Music Psychology, there is a special section dedicated to the decision of listening to music while driving a car. As state of the art, among​ others, are presented: 
+In the Oxford Handbook of Music Psychology, there is a special section dedicated to the decision of listening to music while driving a car. As state of the art, among others, are presented: 
 * Brodsky, W. and Slor, Z. (2013). Background music as a risk factor for distraction among
 young-novice drivers. Accident Analysis & Prevention, 59, 382–393.
 * Cummings, R., Kopesell, T.D., Moffat, J.M. and Rivara, F.P. (2001). Drowsiness, counter-measures
 to drowsiness, and the risk of a motor vehicle crash. Injury Prevention, 7, 194–199.
-* Ünal, A.B., Steg, L. and Epstude, K. (2012).  e influence of music on mental e ort and driving performance. Accident Analysis and Prevention, 48, 271–278.
-
-Having into account the methods presented in previous studies on the topic, like (Cummings, Koepsell, Moffat and Rivara, 2001), (Ünal, Steg, and Epstude,2012) and (Brodsky and Slor, 2013), there were selected common socio-demographic variables that seems to alter the way music affects the performance of driving a car. This information is useful, as it can determine the variables that have to be taken into account as control variables, and therefore being introduced as part of the questionnaire in the experiment. 
+* Ünal, A.B., Steg, L. and Epstude, K. (2012). The influence of music on mental effort and driving performance. Accident Analysis and Prevention, 48, 271–278.
 
 In Cummings, Koepsell, Moffat, and Rivara (2001), the real scenario is studied (United States):
 As participants in the studies, there were geographically localized drivers in crashes due to deconcentration. The control participants were drivers that the next week, on the same day of the accident, passed for the same road.  
@@ -39,7 +33,7 @@ For taking care of individual differences, each participant completed the Impuls
 The present project supplements the issue of familiar music background impact on driving performance, by giving an intercultural approach. It would be interesting to understand if the impact of familiar music on driving, behaves differently from one culture to another. A sample of citizens in Iran, Colombia and United States is expected to be included.
 
 ## Methods
-Given the revision of the literature, the questionnaire for each participant in the present research is:
+Having into account the methods presented in previous studies on the topic, like (Cummings, Koepsell, Moffat and Rivara, 2001), (Ünal, Steg, and Epstude,2012) and (Brodsky and Slor, 2013), there were selected common variables that seems to alter the way music affects the performance of driving a car, and summed up together in the following questionnaire.
 
 ### Prerequisite:
 * Have you a driver license?
@@ -100,12 +94,8 @@ https://codeincomplete.com/games/racer/v4-final/
 
 ## Preprocessing
 What the group is essentially testing for is if users react to obstacles differently depending on whether they hear music they are familiar with, versus the other levels. For instance, if the user hears lyrics that he or she is not familiar with, is the user more distracted because it is trying to analyze the lyrics and hence has a longer reaction time for obstacles? 
-Given that our variable is the lyrics, we have to assume that the music has no affect on the reaction time. We chose Pop music as musical performance, because it is heard most frequently and hence our cognitive system is already pre-disposed to such melodic pieces – meaning that not much distraction is introduced when playing the song. However, when a popular song arises with lyrics and the user starts singing to the song, then there might be some distraction present. We would like to test if such distraction affects reaction time. Same goes with pop music with foreign lyrics.
-## Basic Statistics
-* How are the features of the data distributed?
-* Can you identify correlations?
-* What can you already infer regarding your research question?
-* What are suitable visualizations for the initial results?
+Given that our variable is the lyrics, we have to assume that the music has no effect​ on the reaction time. We chose Pop music as musical performance, because it is heard most frequently and hence our cognitive system is already pre-disposed to such melodic pieces – meaning that not much distraction is introduced when playing the song. However, when a popular song arises with lyrics and the user starts singing to the song, then there might be some distraction present. We would like to test if such distraction affects reaction time. Same goes with pop music with foreign lyrics.
+
 ## Subsequent steps
 The next steps are to start testing the game with users and gather the results of their reaction time as well as the questionnaire. We would then start analyzing the effects of different levels on the reaction time. The questionnaire would also give us additional information on whether there were other variables involved that could have affected the user’s reaction time. In this case, we would have to normalize the research so to reduce “outside noise” that could affect reaction time apart from our variable.
 Alternatively, if the questionnaire shows an external variable that the user paid attention to and hence affected the reaction time, our group might reconsider changing our variable. 
