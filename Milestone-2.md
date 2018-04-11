@@ -71,3 +71,20 @@ to drowsiness, and the risk of a motor vehicle crash. Injury Prevention, 7, 194â
 
 Which issues are not yet addressed that your project supplements?
 For which part of your project do you need input and/or support from our side?
+
+## Data Gathering
+* How did you obtain/create it?
+* In which format is the data?
+## Preprocessing
+* Transform data so that you can effectively work with it.
+* Is there missing data that you need to account for?
+* Do you need to deal with biases in the data? How?
+## Basic Statistics
+* How are the features of the data distributed?
+* Can you identify correlations?
+* What can you already infer regarding your research question?
+* What are suitable visualizations for the initial results?
+## Subsequent steps
+* How will you proceed?
+* Do you need to adjust your research plan?
+* Which methods did you decide to use?
