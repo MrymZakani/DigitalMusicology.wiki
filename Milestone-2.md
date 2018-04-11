@@ -61,9 +61,12 @@ Calculate score(according to frequency and severity of the violation of speeding
 * In the last 2 hours before the experiment, have you drunk caffeine beverages 
 * Are you experienced in-car video games?
 2. PART 2:
-* Did you enjoy listening to the music?
-* Did the music was similar to what you usually listen to while driving?
+* Did you enjoy listening to the first song played?
+* Did you enjoy listening to the second song played?
+* Did you enjoy listening to the third song played?
+* Was any of the songs played similar to what you usually listen to while driving?
 * Did you find the music boring?
+
 3. PART 3:
 * [Sensation Seeking Scale Questionnaire](http://www.emcdda.europa.eu/html.cfm/index86974EN.html ) (if focused on young people).
 * [Personality test](https://discovermyprofile.com/miniIPIP/introduction.html)
@@ -97,7 +100,7 @@ https://codeincomplete.com/games/racer/v4-final/
 
 ## Preprocessing
 What the group is essentially testing for is if users react to obstacles differently depending on whether they hear music they are familiar with, versus the other levels. For instance, if the user hears lyrics that he or she is not familiar with, is the user more distracted because it is trying to analyze the lyrics and hence has a longer reaction time for obstacles? 
-Given that our variable is the lyrics, we have to assume that the music has no affect on the reaction time. We chose Pop music as musical performances, because it is heard most frequently and hence our cognitive system is already pre-disposed to such melodic pieces – meaning that not much distraction is introduced when playing the song. However, when a popular song arises with lyrics and the user starts singing to the song, then there might be some distraction present. We would like to test if such distraction affects reaction time. Same goes with pop music with foreign lyrics.
+Given that our variable is the lyrics, we have to assume that the music has no affect on the reaction time. We chose Pop music as musical performance, because it is heard most frequently and hence our cognitive system is already pre-disposed to such melodic pieces – meaning that not much distraction is introduced when playing the song. However, when a popular song arises with lyrics and the user starts singing to the song, then there might be some distraction present. We would like to test if such distraction affects reaction time. Same goes with pop music with foreign lyrics.
 ## Basic Statistics
 * How are the features of the data distributed?
 * Can you identify correlations?
