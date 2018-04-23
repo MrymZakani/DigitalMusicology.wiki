@@ -1,18 +1,48 @@
-Interview process
+# Interview process
 
-Requirements
-2 * laptop
-1 * headphone or handsfree
+## Requirements
+
+* 1 laptop for letting interviewee to play game
+* 1 electronic device to fill form + play music
+* 1 headphone or hands-free
 
 
-Preparation
-Open Google form:
+## Preparation
+Users should know how to play game to avoid learning process during experiment which makes errors in results. If they do not know the game ask them to play that before coming to interview. they should have reached score 1000 to be able to participate in experiment.
+
+1. Open Google form:
 https://docs.google.com/forms/d/e/1FAIpQLSdH6oF8i3I88bzX3GSmSZELtyDPi_HG-7wPMWCQNd7Omjugyw/viewform?usp=sf_link
 
-Download 3 musics:
+2. Download 3 musics:
+* No lyrics: http://in.bgu.ac.il/humsos/art/DocLib/Pages/Scientific-Publications-warren/M1short_R2.mp3
+
+* Russian : https://youtu.be/t1iTDM8IEBk
+
+* English: https://youtu.be/e-ORhEE9VVg
+
+* Spanish: https://www.youtube.com/watch?v=_I_D_8Z4sJE
+
+* Persian: https://www.radiojavan.com/mp3s/mp3/Mohsen-Chavoshi-Amire-Bi-Gazand
+
+3. Open RandomNumbersGenerator : https://www.random.org/integers/?num=10&min=1&max=3&col=10&base=10&format=html&rnd=new
+
+4. open timer : https://www.timeanddate.com/timer/
+
+5. open game : http://gabrielecirulli.github.io/2048/
 
 
-Open 
-Process
+## Process
+1. Ask demographic questions and fill the form.
+2. Ask user to do first experiment
+* reset game
+* find an random order based on RandomNumbersGenerator.
+* ask user to wear headphone and start playing when you say.
+* start music + timer / Tell user to start!
+* during experiment, fill the experiment form! 
+* After experiment, write score. ask user to rate her game ( not music) between 1 to 5.
+* Then do the same for other 2 experiments.
+* After completion of 3 experiments ask user about other questions in Experiment Form.
+* Ask user to do Music background test
+* Ask user to do Personality test
 
 
