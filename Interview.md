@@ -27,7 +27,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSdH6oF8i3I88bzX3GSmSZELtyDPi_HG-7wPMWCQ
 
 4. open timer : https://www.timeanddate.com/timer/
 
-5. open game : http://gabrielecirulli.github.io/2048/
+5. open game : https://codeincomplete.com/games/racer/v4-final/
 
 
 ## Process
