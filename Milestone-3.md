@@ -37,12 +37,12 @@ There is just one instruction for them:
 **Drive as far as you can.**
 
 2. After completion of 10 experiments, users are asked to give their feedback about musics they have heard and fill demographic information form on following address:
-https://docs.google.com/forms/d/e/1FAIpQLSdH6oF8i3I88bzX3GSmSZELtyDPi_HG-7wPMWCQNd7Omjugyw/viewform?usp=sf_link
+[Interview form](https://docs.google.com/forms/d/e/1FAIpQLSdH6oF8i3I88bzX3GSmSZELtyDPi_HG-7wPMWCQNd7Omjugyw/viewform?usp=sf_link)
 
 3. Users should fill Music background test which is provided on previous form.
 
 4. User are wanted to fill personality test on following website:
-https://discovermyprofile.com/miniIPIP/introduction.html
+[Personality test](https://discovermyprofile.com/miniIPIP/introduction.html)
 
 
 
