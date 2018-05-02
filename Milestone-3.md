@@ -11,6 +11,7 @@ Final approach was to determine specific characteristics for musics. The propose
 * bpm: 130 to 150
 * popularity: low
 * energy: high
+
 25 songs with above characteristics were proposed, at least 5 for each language. 
 [Proposed songs](https://docs.google.com/spreadsheets/d/1qz_LF2uI0vfYkL3sI0eODyVgxl7ThnisyD1CJHYM4Pk/edit?usp=sharing)
 Musics' features were extracted from [this website](http://www.songkeybpm.com/Advanced)
