@@ -21,21 +21,17 @@
 
 
 ### Process
-1. Users are asked to play following game for 10 minutes.
-
+1. Users are asked to play following game for 10 minutes:
 [Car driving game](https://codeincomplete.com/games/racer/v4-final/)
 This period is divided to 10 one-minute experiments. Game is continuous in this 10 minutes but every minute is considered as separate experiment. In first experiment users will not hear any music. In all following experiments there is music on background. 9 experiments with music are divided to 3 main parts. Users hear 3 different musics during playing the game:
 * Music with no lyrics
 * Music with familiar lyrics ( for all users familiar lyrics is in their mother tongue, to make sure user has no difficulty to understand lyrics)
 * Music with unfamiliar lyrics (in all experiments unfamiliar music is in Russian. Users should not know Russian)
-
 There are 2 main rules about order of musics in these 9 experiments:
 1. Musics' order should be chosen randomly
 1. first music of a part should not be as same as last music of previous part.(to make sure all 3 types of musics have similar conditions)
-
 The qualification of users' driving is based on number of their accidents in each experiment.
 screen should be recorded during game. interviewers are not going to count number of accidents simultaneously to not distract users. After completion of test, number of accidents will be counted for each experiment using recorded video. 
-
 Users should not be given extra information about test and experiment. 
 There is just one instruction for them:
 **Drive as far as you can.**
