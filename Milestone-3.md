@@ -9,12 +9,12 @@
 
 ## user experiment procedure
 
-## Requirements
+### Requirements
 
 * 1 laptop to let interviewee to play game and fill form
 * 1 headphone or hands-free
 
-## Preparation
+### Preparation
 Users should know how to play game to avoid learning process during experiment which makes errors in results. If they do not know the game they will have time to play and learn before starting the experiment.
 
 1. Open Google form:
@@ -27,7 +27,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSdH6oF8i3I88bzX3GSmSZELtyDPi_HG-7wPMWCQ
 5. open game : https://codeincomplete.com/games/racer/v4-final/
 
 
-## Process
+### Process
 1. Ask demographic questions and fill the form.
 
 2. find an random order based on RandomNumbersGenerator.
