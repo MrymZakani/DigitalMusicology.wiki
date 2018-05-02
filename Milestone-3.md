@@ -11,7 +11,7 @@
 
 ### Requirements
 
-* 1 laptop to let interviewee to play game and fill form
+* 1 laptop to let interviewee play game and fill form
 * 1 headphone or hands-free
 
 ### Preparation
@@ -20,15 +20,10 @@ Users should know how to play game to avoid learning process during experiment w
 1. Open Google form:
 https://docs.google.com/forms/d/e/1FAIpQLSdH6oF8i3I88bzX3GSmSZELtyDPi_HG-7wPMWCQNd7Omjugyw/viewform?usp=sf_link
 
-2. Download 3 musics:
-
-3. Open RandomNumbersGenerator : https://www.random.org/integers/?num=10&min=1&max=3&col=10&base=10&format=html&rnd=new
-
-5. open game : https://codeincomplete.com/games/racer/v4-final/
 
 
 ### Process
-1. Ask demographic questions and fill the form.
+1. Users are asked to play game for 10 minutes. this period is divided to 10 parts. Game is continuous in this 10 minutes but every minute is considered as separate experiment. in first experiment users will not hear any music. In all following experiments there is music on background. 9 experiments are divided to 3 parts. users hear 3 different musics in these experiments. 3 times for each of them.
 
 2. find an random order based on RandomNumbersGenerator.
 
