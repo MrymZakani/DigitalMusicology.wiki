@@ -80,6 +80,28 @@ There is just one instruction for them:
 # Initial Analysis
 
 
+## Personality
+### Openness
+* mean: 54.75
+* std: 19.88928
+
+### Conscientiousness
+* mean: 73.5
+* std: 24.25558
+
+### Extroversion
+* mean: 78.75
+* std: 8.958236
+
+### Agreeableness
+* mean: 65.75
+* std: 16.17354
+
+### Neuroticism
+* mean: 54.75
+* std: 23.68368
+
+
 
 # Arising Difficulties
 First of all, an experiment was needed that makes the user react to certain events. Finding such a game was not easy as it would need to be a game that is continuously similar to reduce the bias that certain sections of the game have a different impact to the user’s reaction than others and therefore, it would not be the music affecting the user’s reaction but the game itself. It was decided that a car racing game would give this “stability” within the game as it would simply be following the street.
