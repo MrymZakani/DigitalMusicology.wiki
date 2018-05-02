@@ -80,6 +80,8 @@ There is just one instruction for them:
 # Initial Analysis
 
 
+[[https://github.com/MrymZakani/DigitalMusicology/blob/master/Screen%20Shot%201397-02-13%20at%2001.39.32.png]]
+
 ## Overall feedback about experiment
 
 
