@@ -102,9 +102,6 @@ There is just one instruction for them:
 * std: 23.68368
 
 
-
-Forms response chart. Question title: How much did you enjoy song without lyrics?. Number of responses: 11 responses.
-
 # Arising Difficulties
 First of all, an experiment was needed that makes the user react to certain events. Finding such a game was not easy as it would need to be a game that is continuously similar to reduce the bias that certain sections of the game have a different impact to the user’s reaction than others and therefore, it would not be the music affecting the user’s reaction but the game itself. It was decided that a car racing game would give this “stability” within the game as it would simply be following the street.
 The next difficulty was to find a measurement for reaction. First step was to find a car game where reaction time could be measured. The ideal game would be a car racing game where “things” would pop up unexpectedly and the user would have to avoid that hurdle. If the user runs into it, then it would measured how many times the user has ran into it within a musical piece. Unfortunately, no such perfect game was found. However, a racing game that has consistent tracks, simple navigation of the car “up left right” was found. The reaction time would be the number of times the car would ram into another car.
