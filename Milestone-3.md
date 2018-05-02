@@ -8,7 +8,17 @@ Then 10 pop songs was proposed for each language. A subset of these 40 songs was
 Final approach was to determine specific characteristics for musics. The proposed characteristics were:
 * key: C minor
 * bpm: 130 to 150
-* dancability and energy
+* popularity: low
+* energy: high
+25 songs with above characteristics were proposed, at least 5 for each language. 
+[Proposed songs](https://docs.google.com/spreadsheets/d/1qz_LF2uI0vfYkL3sI0eODyVgxl7ThnisyD1CJHYM4Pk/edit?usp=sharing)
+Musics' features were extracted from [this website](http://www.songkeybpm.com/Advanced)
+Based on BPM, Popularity, Energy, Dance-ability, Happiness, Loudness, Acousticness and most important factor human recognition most similar songs were chosen. The music with no lyrics was found based on other musics.
+[1-min Persian music](https://www.dropbox.com/sh/gr7sh0a5j01gchk/AACgs_W1YKS6GU8hEICN81Q5a?dl=0&preview=Reza-Sadeghi-Kafshe-Ahani+(online-audio-converter.com).mp3)
+[1-min Spanish music](https://www.dropbox.com/sh/gr7sh0a5j01gchk/AACgs_W1YKS6GU8hEICN81Q5a?dl=0&preview=Spanish1min.mp3)
+[1-min French music](https://www.dropbox.com/sh/gr7sh0a5j01gchk/AACgs_W1YKS6GU8hEICN81Q5a?dl=0&preview=Claudio-Capeo-Dis-le-moi+copy.mp3)
+[1-min Russian music](https://www.dropbox.com/sh/gr7sh0a5j01gchk/AACgs_W1YKS6GU8hEICN81Q5a?dl=0&preview=Руки-Вверх-Лучший-парень+copy.mp3)
+[1-min music without lyrics](https://www.dropbox.com/sh/gr7sh0a5j01gchk/AACgs_W1YKS6GU8hEICN81Q5a?dl=0&preview=karaoke.mp3)
 
 
 ## user experiment procedure
