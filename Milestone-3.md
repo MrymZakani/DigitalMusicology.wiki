@@ -21,10 +21,10 @@
 
 
 ### Process
-1. Users are asked to play game for 10 minutes. this period is divided to 10 one-minute experiments. Game is continuous in this 10 minutes but every minute is considered as separate experiment. in first experiment users will not hear any music. In all following experiments there is music on background. 9 experiments with music are divided to 3 main parts. users hear 3 different musics during playing the game:
-* No lyrics One of musics is without lyrics. 
-* With familiar lyrics ( for all users familiar lyrics is in user's mother tongue, to make sure user has no difficulty to understand lyrics)
-* With unfamiliar lyrics (in all experiments unfamiliar music is in Russian. Users should not know Russian)
+1. Users are asked to play game for 10 minutes. This period is divided to 10 one-minute experiments. Game is continuous in this 10 minutes but every minute is considered as separate experiment. In first experiment users will not hear any music. In all following experiments there is music on background. 9 experiments with music are divided to 3 main parts. Users hear 3 different musics during playing the game:
+* Music with no lyrics
+* Music with familiar lyrics ( for all users familiar lyrics is in user's mother tongue, to make sure user has no difficulty to understand lyrics)
+* Music with unfamiliar lyrics (in all experiments unfamiliar music is in Russian. Users should not know Russian)
 
 There are 2 main rules about order of musics in these 9 experiments:
 1. Musics' order should be chosen randomly
