@@ -79,7 +79,11 @@ There is just one instruction for them:
 
 # Initial Analysis
 
+Number of accidents during pilot:
+[[https://github.com/MrymZakani/DigitalMusicology/blob/master/Screen%20Shot%201397-02-13%20at%2001.47.35.png]]
 
+
+Number of accidents during main experiment:
 [[https://github.com/MrymZakani/DigitalMusicology/blob/master/Screen%20Shot%201397-02-13%20at%2001.39.32.png]]
 
 ## Overall feedback about experiment
