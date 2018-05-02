@@ -2,7 +2,7 @@
 
 ## Choosing musics
 
-One of the most important phases in this project was choosing music. The best state was to have same song in different languages(Spanish,French,Persian and Russian) but with same music to avoid all problems which might be made by having different musics.
+One of the most important phases in this project was choosing music. The best state was to have same song in different languages(Spanish,French,Persian and Russian) to avoid all problems which might be made by having different musics.
 The christian song was chosen at first. But as the rhythm of music is not proper for driving or even playing it was rejected.
 Then 10 pop songs was proposed for each language. A subset of these 40 songs was selected which did not have satisfying similarity. 
 Final approach was to determine specific characteristics for musics. The proposed characteristics were:
