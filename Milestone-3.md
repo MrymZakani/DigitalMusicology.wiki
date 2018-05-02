@@ -79,11 +79,11 @@ There is just one instruction for them:
 
 # Initial Analysis
 
-Number of accidents during pilot:
+Number of accidents during pilot:(each line demonstrate one user, x-axis shows experiments, y-axis is number of accidents)
 [[https://github.com/MrymZakani/DigitalMusicology/blob/master/Screen%20Shot%201397-02-13%20at%2001.47.35.png]]
 
 
-Number of accidents during main experiment:
+Number of accidents during main experiment:(each line demonstrate one user, x-axis shows experiments, y-axis is number of accidents)
 [[https://github.com/MrymZakani/DigitalMusicology/blob/master/Screen%20Shot%201397-02-13%20at%2001.39.32.png]]
 
 ## Overall feedback about experiment
