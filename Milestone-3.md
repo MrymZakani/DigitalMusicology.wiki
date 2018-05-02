@@ -15,9 +15,9 @@
 * 1 headphone or hands-free
 
 ### Preparation
-A sequence of background music is prepared for each user.
+* A sequence of background music is prepared for each user.
 
-Users should know how to play game to avoid learning process during experiment which makes errors in results. If they do not know the game they will have time to play and learn before starting the experiment.
+* Users should know how to play game to avoid learning process during experiment which makes errors in results. If they do not know the game they will have time to play and learn before starting the experiment.
 
 
 ### Process
