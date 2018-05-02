@@ -73,6 +73,7 @@ There is just one instruction for them:
 
 
 # Basic statistics on gathered data
+6 persons were interviewed for pilot. After consulting with TAs changes to pilot was applied and main interviews started. 4 interviews has been done so far.
 
 
 
