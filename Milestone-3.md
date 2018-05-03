@@ -86,9 +86,20 @@ Number of accidents during pilot:(each line demonstrate one user, x-axis shows e
 Number of accidents during main experiment:(each line demonstrate one user, x-axis shows experiments, y-axis is number of accidents)
 [[https://github.com/MrymZakani/DigitalMusicology/blob/master/Screen%20Shot%201397-02-13%20at%2001.39.32.png]]
 
-Performance of participants in Russian parts:
+Performance of participants in Russian parts (Foreign language):
 [[https://github.com/MrymZakani/DigitalMusicology/blob/master/Screen%20Shot%201397-02-13%20at%2002.07.20.png]]
 
+One result of interest is to see whether the number of accidents that participants had while listening karaoke songs, depends whether the participant is French, Persian or Spanish native speaker. The mean of accidents has similar results for the three groups, being respectively 4.17, 4 and 4. 
+
+Nonetheless, the number of accidents that participants had while listening familiar and foreign songs, seems to depend whether the participant is French, Persian or Spanish native speaker. The mean number of accidents while listening to familiar songs is respectively 3.67, 7.33, 6.33. The mean number of accidents while listening to foreign songs is respectively 4.50, 6.67, 3.67.
+
+The second step is to identify if this difference of means is statistically significant in the three groups. With this purpose, Kruskall-Wallis tests are performed. 
+
+With a chi-squared of 0, and a p-value of 1, there is evidence to say that the number of accidents that participants had while listening karaoke songs is statistically the same whether the participant is French, Persian or Spanish native speaker.
+
+With a chi-squared of 2.7, and a p-value of 0.2592, there is evidence to say that the number of accidents that participants had while listening to familiar songs is statistically the same whether the participant is French, Persian or Spanish native speaker.
+
+With a chi-squared of 2.25, and a p-value of 0.3247, there is evidence to say that the number of accidents that participants had while listening to foreign songs is statistically the same whether the participant is French, Persian or Spanish native speaker.
 
 ## Overall feedback about experiment
 
@@ -116,17 +127,7 @@ Performance of participants in Russian parts:
 * mean: 54.75
 * std: 23.68368
 
-One result of interest is to see whether the number of accidents that participants had while listening karaoke songs, depends whether the participant is French, Persian or Spanish native speaker. The mean of accidents has similar results for the three groups, being respectively 4.17, 4 and 4. 
 
-Nonetheless, the number of accidents that participants had while listening familiar and foreign songs, seems to depend whether the participant is French, Persian or Spanish native speaker. The mean number of accidents while listening to familiar songs is respectively 3.67, 7.33, 6.33. The mean number of accidents while listening to foreign songs is respectively 4.50, 6.67, 3.67.
-
-The second step is to identify if this difference of means is statistically significant in the three groups. With this purpose, Kruskall-Wallis tests are performed. 
-
-With a chi-squared of 0, and a p-value of 1, there is evidence to say that the number of accidents that participants had while listening karaoke songs is statistically the same whether the participant is French, Persian or Spanish native speaker.
-
-With a chi-squared of 2.7, and a p-value of 0.2592, there is evidence to say that the number of accidents that participants had while listening to familiar songs is statistically the same whether the participant is French, Persian or Spanish native speaker.
-
-With a chi-squared of 2.25, and a p-value of 0.3247, there is evidence to say that the number of accidents that participants had while listening to foreign songs is statistically the same whether the participant is French, Persian or Spanish native speaker.
 
 # Arising Difficulties
 First of all, an experiment was needed that makes the user react to certain events. Finding such a game was not easy as it would need to be a game that is continuously similar to reduce the bias that certain sections of the game have a different impact to the user’s reaction than others and therefore, it would not be the music affecting the user’s reaction but the game itself. It was decided that a car racing game would give this “stability” within the game as it would simply be following the street.
