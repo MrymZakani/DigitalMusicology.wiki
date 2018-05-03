@@ -90,7 +90,7 @@ Performance of participants in Russian parts (Foreign language):
 [[https://github.com/MrymZakani/DigitalMusicology/blob/master/Screen%20Shot%201397-02-13%20at%2002.07.20.png]]
 
 Number of accidents in different modalities by native tongue:
-![](https://github.com/ypyelab/hello-world/blob/master/LanguagevsFamiliarity.pdf)
+![](https://github.com/ypyelab/hello-world/blob/master/LanguagevsFamiliarity-001.jpg)
 
 One result of interest is to see whether the number of accidents that participants had while listening karaoke songs, depends whether the participant is French, Persian or Spanish native speaker. The mean of accidents has similar results for the three groups, being respectively 4.17, 4 and 4. 
 
