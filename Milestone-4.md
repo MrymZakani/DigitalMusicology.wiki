@@ -15,7 +15,8 @@ The proportion of accidents within the lyrical song of the mother tongue, the Fr
 
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.24.45.png)
 
-
+When comparing how users perform between the three musical pieces, it shows that French users are the only users whose proportion of accidents is highest with the foreign lyrical song as opposed to the other users whose highest accidents are when they listen to the song with their mother tongue. However, when combining all users together, it shows that accidents are higher when the song with lyrics of the mother tongue is performed.  It also shows that there is no difference between foreign language song and the song without any lyrics. It would imply that users get distracted by the lyrics of their mother tongue. They try to listen to what the singer is saying, which affects their performance. 
+This could relate to Patel’s theory of language processing, where specific syntax is applied in the cognitive system. This additional application of syntax to the mother tongue increases the chance of distraction and hence affects the performance negatively. Foreign language seems not to affect the application of syntax as the language is not understood and hence no such language process is applied, hence the outcome is similar to the one as if there were no lyrics performed. 
 
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.27.35.png)
 
