@@ -3,17 +3,17 @@
 
 # Native language and performance
 
-![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.17.17.png)
+![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.24.30.png)
 
 
-![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.12.57.png)
+![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.27.21.png)
 
 
-![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.13.19.png)
+![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.24.45.png)
 
 
 
-![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.12.36.png)
+![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.27.35.png)
 
 
 
