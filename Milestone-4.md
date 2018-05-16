@@ -5,6 +5,8 @@
 
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.24.30.png)
 
+The zig-zag graph of each experiment throughout the 10 minutes of the car racing game indicates that there is no learning involved during the game. This means that number of accidents do not decrease as time passes by because the user has learned how to maneuver better. The graph indicates that no such learning takes place. It might also indicate that the user’s experience during the game is not predictable since competitive cars have their own way of maneuvering in the race and the user has no idea how. 
+
 
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.27.21.png)
 
