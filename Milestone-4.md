@@ -2,6 +2,12 @@ Results
 
 Final Analysis 
 
+
+![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.17.17.png)
+
+
+
+
 Personalities: 
 
 Competitive personalities mostly performed better than personalities that are more team players when the song with their mother tongue was played, but performed slightly worse when foreign lyrics were played, and there was no difference between the two personalities when the song with no lyrics was played. 
