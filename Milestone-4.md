@@ -29,8 +29,6 @@ Competitive personalities mostly performed better than personalities that are mo
 
 Impulsive users had a higher number of accidents than organized users in all levels of musical performances. The difference is larger when music with foreign music is played. 
 
-Users with a high emotion level perform better than those with low emotion levels on all music performances. The difference in performance between the two personalities decreases when no lyrics or foreign lyrical songs are played. 
-
 Extroverts consistently perform better than introverts on all musical performances. However, the difference is negligible when no lyrics are played, while the difference is higher when the foreign lyrical song is played. It would coincide with Eysenck's Theory of Personality and the Role of Background Music in Cognitive Task Performance since he claimed that adding external stimuli to extroverts would improve their performance while introverts do not require such stimuli – introverts’ performance would decline when external stimuli are introduced. In the case of no lyrics, the stimulus is small compared to the other songs, so the difference between extroverts and introverts is the smallest. However, when you introduce additional stimuli like lyrics, the difference in performance between the two increases. With foreign lyrical songs showing the biggest difference in performance, it could be supposed that introverts have a hard time processing non-familiar lyrics and hence perform much worse than the extroverts who thrive on external stimuli. 
 
 Users who are more emotional perform worse than those who are more relaxed. Users who are emotional also have a low confidence interval, meaning that more consistent with their performance relative to the relaxed users who have a higher interval. The biggest difference is when the song with no lyrics is played. This is when the relaxed users have the lowest number of accidents. It could be related to Eysenck’s theory that background stimuli without lyrics could enhance performance of those who are usually relaxed, while users who are emotional consistently perform at the same level no matter what song is played. It would mean that the song would evoke certain emotions in the user which affects its performance. 
@@ -59,7 +57,9 @@ Users with a higher music perceptual abilities, meaning those who are able to ju
 Users with high singing abilities, meaning those who sing the pitch given without any problems, performed better than those who have lower singing abilities in the songs with no lyrics and the one with lyrics of their mother tongue. Given that they have the “ear” for music, it would make sense that their cognitive system processes songs with no lyrics and familiar lyrics better than those with low singing abilities. In the case of foreign lyrics, the two types of users perform basically the same, with the one with higher abilities a slight higher number of accidents than the one with low abilities. It would go back to the cognitive system trying to process the foreign language, which can affect performance. 
 
 
-https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.47.06.png
+![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.47.06.png)
+
+Users with a high emotion level perform better than those with low emotion levels on all music performances. The difference in performance between the two personalities decreases when no lyrics or foreign lyrical songs are played. 
 
 https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.47.14.png
 
