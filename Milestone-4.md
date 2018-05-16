@@ -20,7 +20,7 @@ This could relate to Patel’s theory of language processing, where specific syn
 
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.27.35.png)
 
-
+In the boxplot it is observable that the greatest proportion of accidents is significantly higher than the upper 25% limit of the boxplot indicating that the variation of proportion of accidents in the mother tongue between Persian users is quite high, while with the other users the highest values are not that far away from the main box. 
 
 
 # Personalities
