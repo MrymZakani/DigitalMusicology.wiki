@@ -61,7 +61,7 @@ Users with high singing abilities, meaning those who sing the pitch given withou
 
 Users with a high emotion level perform better than those with low emotion levels on all music performances. The difference in performance between the two personalities decreases when no lyrics or foreign lyrical songs are played. 
 
-https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.47.14.png
+![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.47.14.png)
 
 
 - “Language, music, syntax and the brain” by Aniruddh D Patel
