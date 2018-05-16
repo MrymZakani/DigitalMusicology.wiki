@@ -10,6 +10,8 @@ The zig-zag graph of each experiment throughout the 10 minutes of the car racing
 
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.27.21.png)
 
+The proportion of accidents within the lyrical song of the mother tongue, the French users seem to have performed the best compared to the other two languages. It is also below the average of all languages combined. Spanish users perform the worst. However, in foreign language lyrics, the tables turn and the French users have the highest proportion of accidents while the Spanish users the lowest. When no lyrics are played. Spanish has a slightly higher proportion of accidents over French and Person, who perform the same. 
+
 
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.24.45.png)
 
