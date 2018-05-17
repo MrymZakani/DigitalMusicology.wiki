@@ -30,8 +30,11 @@ Overall, as mentioned before, the song with the lyrics of the mother tongue caus
 One of the aspects demanded of the participants was to rate on a scale from one to seven, how pleasant they have found the songs played through the game. The song without lyrics have an average score of 4.7(sd.1.53)-mostly pleasant, the song in a different language of the native tongue has an average score of 3.7(sd.1.66)-mostly dis pleasant, and the songs in the native tongue, this is, in French, Spanish and Persian have an average score of 4.1, 4.2, 4.4 respectively-mostly pleasant.
 
 One of the interests in this research was to notice whether the task performance was related with the valence of the song. This is if given a pleasant song, the participant was more prone to distract, and therefore to have more accidents. The following image shows the situation for the seven possible scores of the valence of the songs.
-[Valence of songs on performance](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Valence_Accidents_byLanguage.pdf)
+![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Valence_Accidents_byLanguage-001.jpg)
+
 From there, one can notice that there is not a direct linear relationship between those variables. Nonetheless, for the native Spanish and Persian speakers, one can notice that in the extreme values of the valence of the song, there seems to be a relationship with the proportion of accidents. This means, that for those two types of participants if they strongly dislike the song is more probable that they have a lower proportion of accidents than if they strongly like the song. 
+
+Additionally, it was found that if the song was one in the native tongue, the Pearson correlation between the valence of the song and the task performance is 0.40. This is a linear weak to moderate relation, nonetheless, it means that as a song from the native tongue is more pleasurable, there are made more accidents weak relation. 
 
 # Personalities
 
