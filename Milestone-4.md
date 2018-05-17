@@ -10,7 +10,9 @@ Blue line corresponds to average of all users' performance in each of above char
 
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/lyrics-comparision.jpg)
 
-The proportion of accidents within the lyrical song of the mother tongue, the French users seem to have performed the best compared to the other two languages. It is also below the average of all languages combined. Spanish users perform the worst. However, in foreign language lyrics, the tables turn and the French users have the highest proportion of accidents while the Spanish users the lowest. When no lyrics are played. Spanish has a slightly higher proportion of accidents over French and Person, who perform the same. 
+The left chart demonstrates the proportion of accidents whereas the right chart shows number of accidents.
+Based on left chart within the lyrical song of the mother tongue, the French users seem to have performed the best (had less accidents) compared to the other two languages. It is also below the average of all languages combined. In case of familiar songs Spanish users perform the worst in case of numbers(right chart). However, in foreign language lyrics, the tables turn and the French users have the highest proportion of accidents while the Spanish users the lowest. When no lyrics are played. Spanish has a slightly higher proportion of accidents over French and Persian, who perform the same. 
+Based on this chart we could conclude that our hypothesis about having more accidents(performing worse) during listening to familiar music will be rejected As French users does not obey this rule and they have more accidents when they listen to foreign music.
 
 
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.24.45.png)
