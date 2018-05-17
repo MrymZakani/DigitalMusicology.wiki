@@ -45,6 +45,10 @@ Open users, those who are more liberal in their lifestyle, perform worse than th
 Users were asked to fill questionnaire about music sophistication. The questions were based on Goldsmiths Musical Sophistication index. 
 
 ## Musical Training
+
+Low Musical Training     20
+High Musical Training    10
+
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.46.47.png)
 
 Users with higher musical training have performed slightly better in familiar lyrical songs and better when there were no lyrics to the song. However, users with low musical training have performed better in the foreign lyrical song. The lower performance could be associated with Patel’s article on “Language, music, syntax and the brain”, which involves processing of music and language. For users with higher musical training, the background music might have little effect of how the brain processes it as the cognitive system has already been exposed to such melodic genres, however, when the foreign language was introduced, the cognitive system might put more processing power of the foreign lyrics since it is unexpected. This unexpected event has a higher impact on the cognitive system and hence affects performance. For users with low musical training, the expectation of hearing a specific pattern within a musical piece is smaller, so processing remains constant no matter what lyrics. 
