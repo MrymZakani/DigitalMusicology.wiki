@@ -98,7 +98,7 @@ Users with high singing abilities, meaning those who sing the pitch given withou
 Exactly half of users have high emotions and other half have low emotions.
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.47.06.png)
 
-There is no obvious difference between users with high or low emotions in case of performance. 
+There is no obvious difference between users with high and low emotions in case of performance. 
 
 ## Active Engagement
 17 users have low active engagement and 13 users have high.
