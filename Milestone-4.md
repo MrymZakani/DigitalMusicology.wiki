@@ -36,20 +36,28 @@ One of the interests in this research was to notice whether the task performance
 
 From there, one can notice that there is not a direct linear relationship between those variables. Nonetheless, for the native Spanish and Persian speakers, one can notice that in the extreme values of the valence of the song, there seems to be a relationship with the proportion of accidents. This means, that for those two types of participants if they strongly dislike the song is more probable that they have a lower proportion of accidents than if they strongly like the song. 
 
-Additionally, it was found that if the song was one in the native tongue, the Pearson correlation between the valence of the song and the task performance is 0.40. This is a linear weak to moderate relation, nonetheless, it means that as a song from the native tongue is more pleasurable, there are made more accidents weak relation. 
+Additionally, it was found that if the song was one in the native tongue, the Pearson correlation between the valence of the song and the task performance is 0.40. This linear weak relation suggests that as a song from the native tongue is more pleasurable, there are made more accidents. 
 
 # Personalities
 
+Another measured aspect was the score in the 5 BIG traits of personality: openness, conscientiousness, agreeableness, extraversion, and neuroticism. The average in openness was 53.26(sd.23.75)-balanced between traditional and liberals, in conscientiousness was 63.03 (sd.23.27)-mostly organized,  in extraversion was 63.87 (sd.21.35)-mostly extroverts, in agreeableness was 56.87(sd.19.66)-mostly competitive and in neuroticism was 61.8 (sd.20.56)-mostly easily stressed and emotional.
+
+The correlation between the total number of accidents and the score in openness is 0.35. This linear weak relation suggests that as a person is more liberal, there are more accidents in the game. Traditional would imply that users follow certain rules to get to the goal, while liberal users are more willing to experiment. In the case of this experiment, traditional users might follow a certain pattern within the car racing game to avoid accidents and perform better in laps, while liberal users might be more risk-taking and hence make more accidents. 
+
+The correlation between the total number of accidents and the score in conscientiousness is 0.51. This linear moderate relation suggests that as a person is more organized, there are more accidents in the game. 
+
+As those two variables have a correlation with the number of accidents a linear regression model was proposed. The model just with the intercept has as Residuals Sum of Squares 411.99, meanwhile, the model that includes openness and conscientiousness has a Residuals Sum of Squares of  251.94, reducing significantly the variance explained by the error (p value= 0.0013). By its part openness and conscientiousness are both significant (p value= 0.023, p value= 0.002, respectively). From its estimate parameters, it can be concluded with 95% level of confidence that for an increment of 10 units in the score of conscientiousness, the number of accidents increments in  0.83. Additionally, it can be concluded that for an increment of 10 units in the score of openness, the number of accidents increments in  0.57.
+
+Another perspective results from the fact that each personality trait goes on a scale from 0 to 100, and that the categorizations are made having into account if the score is higher or lower than 50. With this definition, the thirty participants are divided into 22 extroverts and 8 introverts, 18 liberal and 12 traditional,  19 impulsive and 11 organized, 20 competitive and 10 team workers, 25 easily stressed and emotional and 5 relaxed.
+--
+
 Competitive personalities mostly performed better than personalities that are more team players when the song with their mother tongue was played, but performed slightly worse when foreign lyrics were played, and there was no difference between the two personalities when the song with no lyrics was played. 
 
-Impulsive users had a higher number of accidents than organized users in all levels of musical performances. The difference is larger when music with foreign music is played. 
+
 
 Extroverts consistently perform better than introverts on all musical performances. However, the difference is negligible when no lyrics are played, while the difference is higher when the foreign lyrical song is played. It would coincide with Eysenck's Theory of Personality and the Role of Background Music in Cognitive Task Performance since he claimed that adding external stimuli to extroverts would improve their performance while introverts do not require such stimuli – introverts’ performance would decline when external stimuli are introduced. In the case of no lyrics, the stimulus is small compared to the other songs, so the difference between extroverts and introverts is the smallest. However, when you introduce additional stimuli like lyrics, the difference in performance between the two increases. With foreign lyrical songs showing the biggest difference in performance, it could be supposed that introverts have a hard time processing non-familiar lyrics and hence perform much worse than the extroverts who thrive on external stimuli. 
 
 Users who are more emotional perform worse than those who are more relaxed. Users who are emotional also have a low confidence interval, meaning that more consistent with their performance relative to the relaxed users who have a higher interval. The biggest difference is when the song with no lyrics is played. This is when the relaxed users have the lowest number of accidents. It could be related to Eysenck’s theory that background stimuli without lyrics could enhance performance of those who are usually relaxed, while users who are emotional consistently perform at the same level no matter what song is played. It would mean that the song would evoke certain emotions in the user which affects its performance. 
-
-Open users, those who are more liberal in their lifestyle, perform worse than those who have a more traditional lifestyle in all types of songs in the experiment. Traditional would imply that users follow certain rules to get to the goal, while liberal users are more willing to experiment. In the case of this experiment, traditional users might follow a certain pattern within the car racing game to avoid accidents and perform better in laps, while liberal users might be more risk taking and hence make more accidents. 
-
 
 
 # Musical sophistication
