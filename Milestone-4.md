@@ -64,9 +64,6 @@ Competitive personalities mostly performed better than personalities that are mo
 
 Extroverts performed worst than introverts with the song in their mother tongue and with the song without lyrics. However, their performance is better with the song with the foreign lyrics. It coincides with Eysenck's Theory of Personality and the Role of Background Music in Cognitive Task Performance since he claimed that adding external stimuli to extroverts would improve their performance while introverts do not require such stimuli – introverts’ performance would decline when external stimuli are introduced. Foreign lyrical songs should be contemplated as the most external of the available stimuli, and therefore, introverts perform much worse than the extroverts who thrive on external stimuli. 
 
-Users who are more emotional perform worse than those who are more relaxed. Users who are emotional also have a low confidence interval, meaning that more consistent with their performance relative to the relaxed users who have a higher interval. The biggest difference is when the song with no lyrics is played. This is when the relaxed users have the lowest number of accidents. It could be related to Eysenck’s theory that background stimuli without lyrics could enhance performance of those who are usually relaxed, while users who are emotional consistently perform at the same level no matter what song is played. It would mean that the song would evoke certain emotions in the user which affects its performance. 
-
-
 # Musical sophistication
 Users were asked to fill questionnaire about music sophistication. The questions were based on Goldsmiths Musical Sophistication index. 
 
