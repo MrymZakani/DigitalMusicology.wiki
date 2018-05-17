@@ -50,12 +50,17 @@ As those two variables have a correlation with the number of accidents a linear 
 
 Another perspective results from the fact that each personality trait goes on a scale from 0 to 100, and that the categorizations are made having into account if the score is higher or lower than 50. With this definition, the thirty participants are divided into 22 extroverts and 8 introverts, 18 liberal and 12 traditional,  19 impulsive and 11 organized, 20 competitive and 10 team workers, 25 easily stressed and emotional and 5 relaxed. The following figures show the effect of personality treats in the music impact on the proportion of accidents.
 
+![Agreeableness](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/interaction%20effects/Style_Accidents_Agreeableness.jpg)
 
---
+![Conscientiousness](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/interaction%20effects/Style_Accidents_Conscientiousness.jpg)
+
+![Extraversion](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/interaction%20effects/Style_Accidents_Extraversion.jpg)
+
+![Neuroticism](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/interaction%20effects/Style_Accidents_Neuroticism.jpg)
+
+![Openness](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/interaction%20effects/Style_Accidents_Openness.jpg)
 
 Competitive personalities mostly performed better than personalities that are more team players when the song with their mother tongue was played, but performed slightly worse when foreign lyrics were played, and there was no difference between the two personalities when the song with no lyrics was played. 
-
-
 
 Extroverts consistently perform better than introverts on all musical performances. However, the difference is negligible when no lyrics are played, while the difference is higher when the foreign lyrical song is played. It would coincide with Eysenck's Theory of Personality and the Role of Background Music in Cognitive Task Performance since he claimed that adding external stimuli to extroverts would improve their performance while introverts do not require such stimuli – introverts’ performance would decline when external stimuli are introduced. In the case of no lyrics, the stimulus is small compared to the other songs, so the difference between extroverts and introverts is the smallest. However, when you introduce additional stimuli like lyrics, the difference in performance between the two increases. With foreign lyrical songs showing the biggest difference in performance, it could be supposed that introverts have a hard time processing non-familiar lyrics and hence perform much worse than the extroverts who thrive on external stimuli. 
 
