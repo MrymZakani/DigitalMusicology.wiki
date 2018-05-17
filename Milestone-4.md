@@ -47,6 +47,8 @@ Users were asked to fill questionnaire about music sophistication. The questions
 ## Musical Training
 
 Low Musical Training     20
+
+
 High Musical Training    10
 
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.46.47.png)
