@@ -42,6 +42,7 @@ Open users, those who are more liberal in their lifestyle, perform worse than th
 
 
 # Musical sophistication
+Users were asked to fill questionnaire about music sophistication. The questions were based on Goldsmiths Musical Sophistication index. 
 
 ## Musical Training
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.46.47.png)
