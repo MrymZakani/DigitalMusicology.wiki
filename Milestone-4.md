@@ -58,15 +58,17 @@ Users with high musical sophistication, meaning that they can sing songs from me
 
 Users with a higher music perceptual abilities, meaning those who are able to judge if someone is a good singer or not, or spot mistakes in a musical piece, perform better when the song has lyrics of their mother tongue or no lyrics at all, compared to those with low musical abilities – though the difference is small. The performance reverses when foreign lyrical song is played also with a small difference. The foreign lyrical song might again throw off the users with higher musical abilities due to the unexpected as explained above.
 
+## Singing Abilities
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.46.09.png)
 
 Users with high singing abilities, meaning those who sing the pitch given without any problems, performed better than those who have lower singing abilities in the songs with no lyrics and the one with lyrics of their mother tongue. Given that they have the “ear” for music, it would make sense that their cognitive system processes songs with no lyrics and familiar lyrics better than those with low singing abilities. In the case of foreign lyrics, the two types of users perform basically the same, with the one with higher abilities a slight higher number of accidents than the one with low abilities. It would go back to the cognitive system trying to process the foreign language, which can affect performance. 
 
-
+## Emotions
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.47.06.png)
 
 Users with a high emotion level perform better than those with low emotion levels on all music performances. The difference in performance between the two personalities decreases when no lyrics or foreign lyrical songs are played. 
 
+# Active Engagement
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.47.14.png)
 
 
