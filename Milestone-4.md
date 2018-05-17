@@ -8,17 +8,18 @@
 The zig-zag graph of each experiment throughout the 10 minutes of the car racing game indicates that there is no learning involved during the game. This means that number of accidents do not decrease as time passes by because the user has learned how to maneuver better. The graph indicates that no such learning takes place. It might also indicate that the user’s experience during the game is not predictable since competitive cars have their own way of maneuvering in the race and the user has no idea how. 
 
 
-![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.27.21.png)
+![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/lyrics-comparision.jpg)
 
 The proportion of accidents within the lyrical song of the mother tongue, the French users seem to have performed the best compared to the other two languages. It is also below the average of all languages combined. Spanish users perform the worst. However, in foreign language lyrics, the tables turn and the French users have the highest proportion of accidents while the Spanish users the lowest. When no lyrics are played. Spanish has a slightly higher proportion of accidents over French and Person, who perform the same. 
 
 
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.24.45.png)
 
+![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2002.14.24.png)
 When comparing how users perform between the three musical pieces, it shows that French users are the only users whose proportion of accidents is highest with the foreign lyrical song as opposed to the other users whose highest accidents are when they listen to the song with their mother tongue. However, when combining all users together, it shows that accidents are higher when the song with lyrics of the mother tongue is performed.  It also shows that there is no difference between foreign language song and the song without any lyrics. It would imply that users get distracted by the lyrics of their mother tongue. They try to listen to what the singer is saying, which affects their performance. 
 This could relate to Patel’s theory of language processing, where specific syntax is applied in the cognitive system. This additional application of syntax to the mother tongue increases the chance of distraction and hence affects the performance negatively. Foreign language seems not to affect the application of syntax as the language is not understood and hence no such language process is applied, hence the outcome is similar to the one as if there were no lyrics performed. 
 
-![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.27.35.png)
+![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/lyrics-comparision-box.jpg)
 
 In the boxplot it is observable that the greatest proportion of accidents is significantly higher than the upper 25% limit of the boxplot indicating that the variation of proportion of accidents in the mother tongue between Persian users is quite high, while with the other users the highest values are not that far away from the main box. 
 
