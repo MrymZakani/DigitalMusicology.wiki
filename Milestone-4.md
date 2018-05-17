@@ -26,6 +26,12 @@ It is interesting to observe how the foreign lyrical song had a different effect
 For Spanish users, the Russian song seems to cause a very concentrated proportion of accidents as shown in the boxplot – meaning that higher 50% of the values are essentially the same proportion of accidents, while the lower 50% have a higher interval and the number of accidents are more distributed. 
 Overall, as mentioned before, the song with the lyrics of the mother tongue caused a higher proportion of accidents compared to the other variables, but it has also a taller boxplot, so the distribution is quite high and not concentrated. This could potentially imply that users either zoom into the lyrics, causing them to be distracted in addition to the background song, or they might have musical experience already and hence the processing of the music and lyrics might affect them as much. 
 
+# Songs Valence
+One of the aspects demanded of the participants was to rate on a scale from one to seven, how pleasant they have found the songs played through the game. The song without lyrics have an average score of 4.7(sd.1.53)-mostly pleasant, the song in a different language of the native tongue has an average score of 3.7(sd.1.66)-mostly dis pleasant, and the songs in the native tongue, this is, in French, Spanish and Persian have an average score of 4.1, 4.2, 4.4 respectively-mostly pleasant.
+
+One of the interests in this research was to notice whether the task performance was related with the valence of the song. This is if given a pleasant song, the participant was more prone to distract, and therefore to have more accidents. The following image shows the situation for the seven possible scores of the valence of the songs.
+[Valence of songs on performance](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Valence_Accidents_byLanguage.pdf)
+From there, one can notice that there is not a direct linear relationship between those variables. Nonetheless, for the native Spanish and Persian speakers, one can notice that in the extreme values of the valence of the song, there seems to be a relationship with the proportion of accidents. This means, that for those two types of participants if they strongly dislike the song is more probable that they have a lower proportion of accidents than if they strongly like the song. 
 
 # Personalities
 
@@ -86,4 +92,3 @@ The experiment refers to Eysenck’s Theory of Personality which refers as impro
     “Language, music, syntax and the brain” by Aniruddh D Patel
     “Perceiving speech rhythm in music: Listeners classify instrumental songs according to language of origin” by Erin E. Hannon
     “Eysenck's Theory of Personality and the Role of Background Music in Cognitive Task Performance: A Mini-Review of Conflicting Findings and a New Perspective” by Mats B. Küssner
-
