@@ -43,15 +43,17 @@ Open users, those who are more liberal in their lifestyle, perform worse than th
 
 # Musical sophistication
 
-
+## Musical Training
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.46.47.png)
 
 Users with higher musical training have performed slightly better in familiar lyrical songs and better when there were no lyrics to the song. However, users with low musical training have performed better in the foreign lyrical song. The lower performance could be associated with Patel’s article on “Language, music, syntax and the brain”, which involves processing of music and language. For users with higher musical training, the background music might have little effect of how the brain processes it as the cognitive system has already been exposed to such melodic genres, however, when the foreign language was introduced, the cognitive system might put more processing power of the foreign lyrics since it is unexpected. This unexpected event has a higher impact on the cognitive system and hence affects performance. For users with low musical training, the expectation of hearing a specific pattern within a musical piece is smaller, so processing remains constant no matter what lyrics. 
 
+## General Musical Sophistication
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.46.57.png)
 
 Users with high musical sophistication, meaning that they can sing songs from memory, or have been complemented for their musical talents, have a lower number of accidents than those with low musical sophistication. However, the confidence interval of those with high musical sophistication is larger than the one of low musical sophistication, which means their performance is more homogeneous than the users with high musical sophistication. This can lead back to the way the users process the musical piece. People with high musical sophistication might have a stronger opinion about the songs they are hearing than those with low sophistication. The stronger the opinion, the higher variance in processing is involved of the melody as well as lyrics. Some users have replied that they did not enjoy the songs performed, so it might affect their performance. 
 
+## Perceptual Abilities
 ![](https://github.com/MrymZakani/DigitalMusicology/blob/master/images/Screen%20Shot%201397-02-27%20at%2001.46.38.png)
 
 Users with a higher music perceptual abilities, meaning those who are able to judge if someone is a good singer or not, or spot mistakes in a musical piece, perform better when the song has lyrics of their mother tongue or no lyrics at all, compared to those with low musical abilities – though the difference is small. The performance reverses when foreign lyrical song is played also with a small difference. The foreign lyrical song might again throw off the users with higher musical abilities due to the unexpected as explained above.
